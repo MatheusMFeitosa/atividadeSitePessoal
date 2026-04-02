@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+        <div class="logo">IFSP - TADS</div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home (CV)</a></li>
+                <li><a href="curso.html">O Curso</a></li>
+                <li><a href="pesquisa.html">Nossa Pesquisa</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="aluno">
+            <img src="minhaFoto.jpeg" alt="Minha Foto" class="foto-perfil">
+            <h1>Matheus Mendes Feitosa</h1>
+            <h2>Estudante de Análise e Desenvolvimento de Sistemas</h2>
+        </section>
+
+        <section class="curriculo">
+            <div class="coluna">
+                <h3>Dados Institucionais</h3>
+                <p><strong>Instituição:</strong> IFSP - Campus São Paulo</p>
+                <p><strong>Prontuário:</strong> SP3214664</p>
+                <p><strong>Turma:</strong> 3º Semestre</p>
+            </div>
+            <div class="coluna">
+                <h3>Objetivos e Habilidades</h3>
+                <p>Busco desenvolver minhas habilidades em front-end e back-end. Atualmente focado em aprender a estruturar páginas semânticas e estilizadas com HTML5 e CSS3 puro.</p>
+                <ul>
+                    <li>HTML5 Semântico</li>
+                    <li>CSS3 (Flexbox, Grid)</li>
+                    <li>Lógica de Programação</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="contato">
+            <div class="card-formulario">
+                <h3>Entre em Contato</h3>
+                <form action="#" method="POST">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required placeholder="Seu nome completo">
+
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required placeholder="seu@email.com">
+
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Escreva sua mensagem..."></textarea>
+
+                    <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Seu Nome - Projeto TADS IFSP</p>
+        <p>Data de Entrega: 07/05/2026 - Mostrar em aula</p>
+    </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
