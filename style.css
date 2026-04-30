@@ -3,115 +3,200 @@
 }
 
 :root {
-    --verde-ifsp: #2b8c37;
-    --verde-claro: #e8f5e9;
-    --cinza-escuro: #333;
-    --cinza-claro: #f4f4f4;
-    --branco: #ffffff;
+    --cinza-claro : #E0E1DD;
+    --braco-branco : #ffffff;
+    --cinza : #778DA9;
+    --preto : #0D1B2A;
+    --azul-escuro : #1B263B;
+    --azul-claro : #415A77;
     --fonte-principal: Arial, Helvetica, sans-serif;
 }
 
 
 body {
     font-family: var(--fonte-principal);
-    background-color: var(--cinza-claro);
-    color: var(--cinza-escuro);
-    line-height: 1.6;
+    font-size: 13px;
+    background: var(--preto);
+    color: var(--cinza-claro);
+    line-height: 1;
     display: flex;
     flex-direction: column;
-    min-height: 100vh;
-}
-
-header {
-    background-color: var(--verde-ifsp);
-    color: var(--branco);
-    padding: 1rem 2rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.logo {
-    font-size: 1.5rem;
-    font-weight: bold;
-}
-
-nav ul {
-    list-style: none;
-    display: flex;
-    gap: 1.5rem;
-}
-
-nav a {
-    color: var(--branco);
-    text-decoration: none;
-    font-weight: bold;
-    transition: color 0.3s;
-}
-
-nav a:hover, nav a.active {
-    color: #a5d6a7;
-    text-decoration: underline;
+    min-height: 100vh ;
 }
 
 main {
     flex: 1;
 }
 
+header {
+    position: sticky;
+    top: 0%;
+
+    background-color: var(--preto);
+    color: var(--cinza-claro);
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1rem;
+
+    box-shadow: #010911 0px 1.5px 2px;
+}
+
+
+.logo {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: var(--cinza-claro);
+    text-decoration: none;
+    font-weight: bold;
+    transition: all ease-in 0.2s;
+
+    padding: 6px 10px;
+}
+
+nav a:hover {
+    color: var(--braco-branco);
+    background-color: var(--azul-escuro);
+    border-radius: 10px;
+}
+
 .aluno {
-    background-color: var(--verde-claro);
-    text-align: center;
-    padding: 3rem 1rem;
     border-bottom: 2px solid #ccc;
+    height: calc(100vh + 2px);
+    margin-top: -72px;
+
+    display: flex;
+
+    justify-content: center;
+    flex-direction:  column;
+    align-items: center;
+    
+}
+
+.aluno .logos{
+
+    width: 20%;
+    height: 10%;
+
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    
+}
+
+.aluno .logos a{
+    text-decoration: none;
+    color: var(--cinza-claro);
+
+    font-size: 3rem;
+
+}
+
+.aluno .logos a i{
+    transition: all ease 0.3s;
+}
+
+.aluno .logos a :hover{
+    color: var(--cinza);
 }
 
 .foto-perfil {
-    width: 150px;
-    height: 150px;
+    aspect-ratio: 1/1;
+    height: 20%;
     border-radius: 50%;
-    border: 4px solid var(--verde-ifsp);
+    border:none;
     object-fit: cover;
-    margin-bottom: 1rem;
+
+    pointer-events: none;
 }
 
 .aluno h1 {
-    color: var(--verde-ifsp);
-    margin-bottom: 0.5rem;
+    color: var(--cinza-claro);
+    margin-bottom: 10px;    
+    margin-top: 30px;
+
+    font-family: sans-serif;
+    font-size: 6rem;
+
+    font-weight: 600;
+}
+
+.aluno h2 {
+    color: var(--cinza-claro);
+    margin-top: 25px;
+    font-weight: 100;
+
+    font-size: 1.5rem;
+
+    letter-spacing: 7px;
 }
 
 .curriculo {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
+    height: 50vh;
+    width: 100%;
+
     gap: 2rem;
     padding: 3rem 2rem;
-    max-width: 1000px;
+    
     margin: 0 auto;
+    
 }
 
 .curriculo .coluna {
-    flex: 1;
-    min-width: 300px;
-    background-color: var(--branco);
+    width: 45%;
+    background-color: var(--braco-branco);
     padding: 1.5rem;
     border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
 }
 
 .curriculo h3 {
-    color: var(--verde-ifsp);
+    color: var(--azul-escuro);
     margin-bottom: 1rem;
-    border-bottom: 2px solid var(--verde-claro);
+    border-bottom: 2px solid var(--azul-escuro  );
     padding-bottom: 0.5rem;
+
+    font-size: 2rem;
+
+    padding-top: 0.5rem;
+}
+
+.curriculo p{
+    color: var(--azul-claro);
+    font-size: 1rem;
+
+    padding-left: 1rem;
+
+    line-height: 1.5;
 }
 
 .curriculo ul {
     margin-left: 1.5rem;
     margin-top: 1rem;
+    color: var(--azul-claro);
+
+    font-size: 1rem;
+
+    line-height: 1.5;
 }
 
 .contato {
     padding: 3rem 2rem;
-    background-color: #e0e0e0;
+    background-color: var(--cinza-claro);
 }
 
 .card-formulario {
@@ -120,12 +205,12 @@ main {
     margin: 0 auto;
     padding: 2rem;
     border-radius: 8px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 10px var(--preto);
 }
 
 .card-formulario h3 {
     text-align: center;
-    color: var(--verde-ifsp);
+    color: var(--azul-escuro);
     margin-bottom: 1.5rem;
 }
 
@@ -142,18 +227,21 @@ label {
 input, textarea {
     width: 100%;
     padding: 0.8rem;
-    border: 1px solid #ccc;
+    border: 1px solid var(--azul-claro);
     border-radius: 4px;
     font-family: var(--fonte-principal);
+
+    resize: none;
 }
 
 input:focus, textarea:focus {
     outline: none;
-    border-color: var(--verde-ifsp);
+    border-color: var(--azul-escuro);
+    
 }
 
 .btn-enviar {
-    background-color: var(--verde-ifsp);
+    background-color: var(--azul-escuro);
     color: var(--branco);
     border: none;
     padding: 1rem;
@@ -165,12 +253,12 @@ input:focus, textarea:focus {
 }
 
 .btn-enviar:hover {
-    background-color: #1e6b26;
+    background-color: var(--preto);
 }
 
 footer {
-    background-color: var(--cinza-escuro);
-    color: var(--branco);
+    background-color: var(--preto);
+    color: var(--cinza-claro);
     text-align: center;
     padding: 1.5rem;
     margin-top: auto;
