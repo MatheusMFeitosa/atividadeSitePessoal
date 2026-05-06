@@ -1,15 +1,16 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Página pessoal</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página pessoal</title>
+    <link rel="stylesheet" href="style.css">
 
 </head>
 
 <body>
-  <header>
+    <header>
         <div class="logo">IFSP - TADS</div>
         <nav>
             <ul>
@@ -25,39 +26,89 @@
             <img src="minhaFoto.jpeg" alt="Minha Foto" class="foto-perfil">
             <h1>Matheus Feitosa</h1>
             <h2>Estudante de Análise e Desenvolvimento de Sistemas</h2>
-            
+
             <ul class="logos">
-                <li><a href="https://www.linkedin.com/in/matheus-feitosa-640a04376/" target="_blank"><i class="fa-brands fa-linkedin"></i></a></li>
-                <li><a href="https://github.com/MatheusMFeitosa" target="_blank"><i class="fa-brands fa-github"></i></a></li>
-            </ul> 
+                <li><a href="https://www.linkedin.com/in/matheus-feitosa-640a04376/" target="_blank"><i
+                            class="fa-brands fa-linkedin"></i></a></li>
+                <li><a href="https://github.com/MatheusMFeitosa" target="_blank"><i class="fa-brands fa-github"></i></a>
+                </li>
+            </ul>
+
+            <a href="#curriculo-ancora" class="scroll-down">
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
         </section>
 
-        <section class="curriculo">
-            <div class="coluna">
-                <h3>Dados Institucionais</h3>
-                <p><strong>Instituição:</strong> IFSP - Campus São Paulo</p>
-                <p><strong>Prontuário:</strong> SP3214664</p>
-                <p><strong>Turma:</strong> 3º Semestre</p>
+        <section class="curriculo" id="curriculo-ancora">
+            <div class="container-cv">
+                <h2 class="titulo-cv">Meu Perfil Profissional</h2>
+                <p class="subtitulo-cv">Busco iniciar minha carreira em
+                    Análise e Desenvolvimento de Sistemas, contribuindo com
+                    desenvolvimento de software, infraestrutura e suporte técnico.</p>
 
-                <h3>Resumo Profissional</h3>
-                <p><strong>Ensino Superior:</strong> Análise e Desenvolvimento de Sistemas - IFSP (Previsão de Conclusão: 2027)</p>
-                <p><strong>Ensino Médio:</strong> Colégio Vitta Vivace - São Paulo (Concluído em: 2023)</p>
-                <p><strong>Projetos Acadêmicos:</strong> Modelagem de bancos de dados relacionais, simulação de topologias de redes, desenvolvimento de aplicações web e java.</p>
-            </div>
-            <div class="coluna">
-                <h3>Objetivos e Habilidades</h3>
-                <p>Busco Iniciar carreira na área de Análise e Desenvolvimento de Sistemas, contribuindo com projetos de tecnologia, desenvolvimento de software e suporte técnico.</p>
-                <ul>
-                    <li>Python, Java, JavaScript, C (iniciante/intermediário)</li>
-                    <li>HTML, CSS (iniciante/intermediário)</li>
-                    <li>Bancos de Dados Relacionais SQL, MySQL (básico).</li>
-                </ul>
-                <h3>Idiomas</h3>
-                <ul>
-                    <li>Português (Nativo)</li>
-                    <li>Inglês (Avançado)</li>
-                    <li>Espanhol (intermediário)</li>
-                </ul>
+                <div class="grid-cv">
+
+                    <div class="cv-card">
+                        <div class="cv-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <h3>Formação Acadêmica</h3>
+                        <div class="cv-item">
+                            <h4>Análise e Desenvolvimento de Sistemas</h4>
+                            <p><strong>IFSP - Campus São Paulo</strong> | 3º Semestre</p>
+                            <p class="cv-detalhe"><i class="fa-regular fa-calendar"></i> Previsão de Conclusão: 2027</p>
+                            <p class="cv-detalhe"><i class="fa-solid fa-id-badge"></i> Prontuário: SP3214664</p>
+                        </div>
+                        <div class="cv-item">
+                            <h4>Ensino Médio</h4>
+                            <p><strong>Colégio Vitta Vivace - São Paulo</strong></p>
+                            <p class="cv-detalhe"><i class="fa-regular fa-calendar-check"></i> Concluído em 2023</p>
+                        </div>
+                    </div>
+
+                    <div class="cv-card">
+                        <div class="cv-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Habilidades Técnicas</h3>
+                        <ul class="cv-lista">
+                            <li><i class="fa-brands fa-python"></i> Python, Java, C, JavaScript</li>
+                            <li><i class="fa-brands fa-html5"></i> HTML5 & CSS3</li>
+                            <li><i class="fa-solid fa-database"></i> Modelagem Relacional e scripts DDL (MySQL)</li>
+                            <li><i class="fa-solid fa-network-wired"></i> Redes IPv4 e Cisco Packet Tracer</li>
+                            <li><i class="fa-solid fa-diagram-project"></i> Diagramas UML e documentação via PlantUML
+                            </li>
+                        </ul>
+                    </div>
+
+
+                    <div class="cv-card">
+                        <div class="cv-icon"><i class="fa-solid fa-briefcase"></i></div>
+                        <h3>Projetos Práticos</h3>
+                        <div class="cv-item">
+                            <h4>Plataforma TechMeet</h4>
+                            <p>Desenvolvimento de plano de negócios e estratégia de pitch para plataforma de eventos de
+                                tecnologia.</p>
+                        </div>
+                        <div class="cv-item">
+                            <h4>Infraestrutura DevPrime</h4>
+                            <p>Simulação de rede corporativa interdepartamental com configuração de VLANs.</p>
+                        </div>
+                        <div class="cv-item">
+                            <h4>Modelagem de Dados Corporativa</h4>
+                            <p>Estruturação de banco de dados para controle de vendas e gestão de privilégios de
+                                usuários.</p>
+                        </div>
+                    </div>
+
+
+                    <div class="cv-card">
+                        <div class="cv-icon"><i class="fa-solid fa-earth-americas"></i></div>
+                        <h3>Idiomas</h3>
+                        <ul class="cv-lista">
+                            <li><i class="fa-solid fa-language"></i> <strong>Português:</strong> Nativo</li>
+                            <li><i class="fa-solid fa-language"></i> <strong>Inglês:</strong> Avançado</li>
+                            <li><i class="fa-solid fa-language"></i> <strong>Espanhol:</strong> Intermediário</li>
+                        </ul>
+                    </div>
+
+                </div>
             </div>
         </section>
 
@@ -72,7 +123,8 @@
                     <input type="email" id="email" name="email" required placeholder="seu@email.com">
 
                     <label for="mensagem">Mensagem:</label>
-                    <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Escreva sua mensagem..."></textarea>
+                    <textarea id="mensagem" name="mensagem" rows="4" required
+                        placeholder="Escreva sua mensagem..."></textarea>
 
                     <button type="submit" class="btn-enviar">Enviar Mensagem</button>
                 </form>
@@ -84,6 +136,8 @@
         <p>&copy; 2026 Matheus Mendes Feitosa - Projeto TADS IFSP</p>
         <p>Data de Entrega: 07/05/2026</p>
     </footer>
-   <script src="https://kit.fontawesome.com/bf19b5ff3e.js" crossorigin="anonymous"></script>  <!-- https://fontawesome.com/ -->
+    <script src="https://kit.fontawesome.com/bf19b5ff3e.js" crossorigin="anonymous"></script>
+    <!-- https://fontawesome.com/ -->
 </body>
+
 </html>
