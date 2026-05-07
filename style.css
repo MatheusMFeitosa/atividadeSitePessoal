@@ -487,12 +487,21 @@ footer {
     flex: 1;
 }
 
-.imagem-tecnologia img {
+.imagem-tecnologia img[alt="Onda Sonora"] {
+    width: 75%;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    pointer-events: none;
+}
+
+.imagem-tecnologia img[alt="Corrie Health"] {
     max-width: 100%;
     border-radius: 10px;
     box-shadow: 0 4px 10px rgba(0,0,0,0.2);
     pointer-events: none;
 }
+
+
 
 .Futuro {
     background-color: var(--preto);
@@ -627,6 +636,10 @@ footer {
 .instituicao {
     background-color: var(--cinza-claro);
     padding: 5rem 2rem;
+}
+
+.instituicao a {
+    color: var(--azul-escuro);
 }
 
 .grid-instituicao {
