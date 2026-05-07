@@ -4,7 +4,7 @@
 
 :root {
     --cinza-claro : #E0E1DD;
-    --braco-branco : #ffffff;
+    --branco-branco : #ffffff;
     --cinza : #778DA9;
     --preto : #0D1B2A;
     --azul-escuro : #1B263B;
@@ -15,13 +15,11 @@
 
 body {
     font-family: var(--fonte-principal);
-    font-size: 13px;
     background: var(--preto);
     color: var(--cinza-claro);
     line-height: 1;
     display: flex;
     flex-direction: column;
-    min-height: 100vh ;
 }
 
 main {
@@ -67,14 +65,13 @@ nav a {
 }
 
 nav a:hover {
-    color: var(--braco-branco);
+    color: var(--branco-branco);
     background-color: var(--azul-escuro);
     border-radius: 10px;
 }
 
 .aluno {
-    border-bottom: 2px solid #ccc;
-    height: calc(100vh + 2px);
+    height: 100vh;
     margin-top: -72px;
 
     display: flex;
@@ -109,7 +106,7 @@ nav a:hover {
     transition: all ease 0.3s;
 }
 
-.aluno .logos a :hover{
+.aluno .logos a:hover{
     color: var(--cinza);
 }
 
@@ -152,7 +149,6 @@ html {
     margin-top: 40px;
     font-size: 2rem;
     color: var(--cinza-claro);
-     
 }
 
 .curriculo {
@@ -176,7 +172,7 @@ html {
 
 .subtitulo-cv {
     text-align: center;
-    max-width: 700px;
+    max-width: 900px;
     margin: 0 auto 4rem auto;
     font-size: 1.1rem;
     line-height: 1.6;
@@ -186,12 +182,12 @@ html {
 
 .grid-cv {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
     gap: 2rem;
 }
 
 .cv-card {
-    background-color: var(--braco-branco);
+    background-color: var(--branco-branco);
     padding: 2.5rem;
     border-radius: 12px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
@@ -200,8 +196,9 @@ html {
 }
 
 .cv-card:last-child {
-    display: flex;
-    flex-direction: column;
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: 350px;
 }
 
 .cv-card:hover {
@@ -213,7 +210,7 @@ html {
     width: 60px;
     height: 60px;
     background-color: var(--azul-escuro);
-    color: var(--braco-branco);
+    color: var(--branco-branco);
     border-radius: 50%;
     display: flex;
     justify-content: center;
@@ -226,27 +223,15 @@ html {
     margin-bottom: 1.5rem;
 }
 
-.cv-item:last-child {
-    margin-bottom: 0;
-}
-
 .cv-card h3 {
     font-size: 1.5rem;
     color: var(--preto);
     margin-bottom: 1.5rem;
     border-bottom: 2px solid var(--cinza-claro);
     padding-bottom: 0.8rem;
-}
-
-.cv-card:last-child {
-    grid-column: 1 / -1;
-    justify-self: center;
-    width: 350px;
-}
+}   
 
 .cv-item h4 {
-    font-size: 1.1rem;
-    color: var(--azul-escuro);
     margin-bottom: 0.4rem;
 }
 
@@ -258,8 +243,8 @@ html {
 }
 
 .cv-detalhe {
-    font-size: 0.9rem !important;
-    color: var(--cinza) !important;
+    font-size: 0.9rem;
+    color: var(--cinza);
 }
 
 .cv-detalhe i {
@@ -277,16 +262,17 @@ html {
     margin-bottom: 1rem;
     display: flex;
     align-items: center;
+    text-align: left;
 }
 
 .cv-lista li i {
     color: var(--azul-escuro);
     font-size: 1.2rem;
-    width: 30px;
+    margin-right: 15px;
 }
 
 .contato {
-    background-color: var(--braco-branco);
+    background-color: var(--branco-branco);
     padding: 6rem 2rem;
     display: flex;
     justify-content: center; 
@@ -312,17 +298,13 @@ html {
 form {
     display: flex;
     flex-direction: column;
+    gap: 0.8rem;
 }
 
 label {
     font-weight: bold;
     color: var(--preto);
-    margin-bottom: 0.5rem;
-    margin-top: 1.5rem;
-}
-
-form label:first-of-type {
-    margin-top: 0;
+    margin-bottom: 0.4rem;
 }
 
 input, textarea {
@@ -332,7 +314,7 @@ input, textarea {
     border-radius: 6px;
     font-family: var(--fonte-principal);
     font-size: 1rem;
-    background-color: var(--braco-branco);
+    background-color: var(--branco-branco);
     resize: none;
     transition: all 0.3s ease;
 }
@@ -345,7 +327,7 @@ input:focus, textarea:focus {
 
 .btn-enviar {
     background-color: var(--azul-escuro);
-    color: var(--braco-branco);
+    color: var(--branco-branco);
     border: none;
     padding: 1.2rem;
     font-size: 1.1rem;
@@ -383,16 +365,20 @@ footer {
     padding: 4rem 2rem;
     height: 50vh;
 
-    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('IntroConnectedHealth.png');
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('imagens/IntroConnectedHealth.jpg');
     background-size: cover;
-    background-position: center;
+    background-position: center bottom 85%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 .Pesquisa .Intro h1 {
     font-size: 3rem;
     font-weight: 900;
     margin-bottom: 1rem;
-    color: var(--braco-branco);
+    color: var(--branco-branco);
 }
 
 .Pesquisa .Intro p{
@@ -408,7 +394,7 @@ footer {
     background-color: var(--cinza-claro);
     width: 100%;
 
-    border-bottom: 3px solid var(--azul-escuro);
+    border-bottom: 2px solid var(--azul-escuro);
 }
 
 .Pilares h2 {
@@ -436,7 +422,7 @@ footer {
 }
 
 .Pilares .cartoes-pilares .cartao {
-    background-color: var(--braco-branco);
+    background-color: var(--branco-branco);
     padding: 2.5rem 1.5rem;
     border-radius: 8px;
     width: 30%;
@@ -530,7 +516,7 @@ footer {
 }
 
 .tec-card {
-    background-color: var(--braco-branco);
+    background-color: var(--branco-branco);
     padding: 2rem 1rem;
     border-radius: 10px;
     width: 15rem;
@@ -564,7 +550,7 @@ footer {
 
 .bloco-desafios {
     background-color: var(--azul-escuro);
-    color: var(--braco-branco);
+    color: var(--branco-branco);
     padding: 3rem;
     border-radius: 12px;
     box-shadow: 0 10px 20px rgba(13, 27, 42, 0.4);
@@ -572,7 +558,7 @@ footer {
 
 .bloco-desafios h2 {
     text-align: center;
-    color: var(--braco-branco);
+    color: var(--branco-branco);
     font-size: 2.2rem;
     margin-bottom: 2rem;
     border-bottom: 1px solid var(--azul-claro);
@@ -580,7 +566,7 @@ footer {
 }
 
 .bloco-desafios h2 i {
-    color: #f1c40f;
+    color: var(--branco-branco);
 }
 
 .lista-desafios {
@@ -606,3 +592,179 @@ footer {
 }
 
 /* ESTILOS DA PÁGINA CURSO */
+
+.topo-curso {   
+    padding: 6rem 2rem;
+    text-align: center;
+    color: var(--branco-branco);
+    border-bottom: 4px solid var(--azul-claro);
+
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('imagens/IFSP-SPO.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center bottom 90%;
+}
+
+.conteudo-topo-curso h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+    font-weight: 900;
+}
+
+.conteudo-topo-curso p {
+    font-size: 1.2rem;
+    width: 80%;
+    margin: 0 auto;
+    line-height: 1.6;
+    color: var(--cinza-claro);
+}
+
+.container-curso {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.instituicao {
+    background-color: var(--cinza-claro);
+    padding: 5rem 2rem;
+}
+
+.grid-instituicao {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 3rem;
+}
+
+.inst-card {
+    background-color: var(--branco-branco);
+    padding: 3rem 2rem;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    border-top: 5px solid var(--azul-escuro);
+    transition: transform 0.3s ease;
+}
+
+.inst-card:hover {
+    transform: translateY(-8px);
+}
+
+.inst-icone {
+    font-size: 3.5rem;
+    color: var(--azul-escuro);
+    margin-bottom: 1.5rem;
+}
+
+.inst-card h2 {
+    color: var(--preto);
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.inst-card p {
+    color: var(--azul-claro);
+    line-height: 1.6;
+    font-size: 1.05rem;
+}
+
+.sobre-ads {
+    background-color: var(--branco-branco);
+    padding: 6rem 2rem;
+}
+
+.linha-curso {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+}
+
+.curso-imagem, .curso-texto {
+    flex: 1;
+}
+
+.curso-imagem img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(13, 27, 42, 0.2);
+}
+
+.curso-texto h2 {
+    color: var(--azul-escuro);
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.curso-texto h2 i {
+    color: var(--azul-claro);
+    margin-right: 10px;
+}
+
+.curso-texto p {
+    font-size: 1.1rem;
+    color: var(--preto);
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.lista-disciplinas {
+    list-style: none;
+}
+
+.lista-disciplinas li {
+    font-size: 0.96rem;
+    margin-bottom: 1rem;
+    color: var(--azul-claro);
+    line-height: 1.5;  
+}
+
+.lista-disciplinas li i {
+    color: var(--azul-escuro);
+    margin-right: 10px;
+}
+
+.ppc {
+    background-color: var(--azul-escuro);
+    padding: 5rem 2rem;
+    text-align: center;
+    color: var(--branco-branco);
+}
+
+.container-ppc {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.ppc h2 {
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.ppc p {
+    font-size: 1.2rem;
+    margin-bottom: 3rem;
+    color: var(--cinza-claro);
+    line-height: 1.5;
+}
+
+.btn-ppc {
+    display: inline-block;
+    background-color: var(--branco-branco);
+    color: var(--azul-escuro);
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.btn-ppc:hover {
+    background-color: var(--cinza-claro);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.btn-ppc i {
+    margin-left: 8px;
+}
